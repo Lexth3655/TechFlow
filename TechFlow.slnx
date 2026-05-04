@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/A.Domian/">
+    <Project Path="TechFlow.Domain/TechFlow.Domain.csproj" />
+  </Folder>
+  <Folder Name="/B.Core/">
+    <Project Path="TechFlow.Core/TechFlow.Core.csproj" />
+  </Folder>
+  <Folder Name="/C.Persistence/">
+    <Project Path="TechFlow.Persistence/TechFlow.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/D.API/">
+    <Project Path="TechFlow.API/TechFlow.API.csproj" />
+  </Folder>
+  <Folder Name="/E.Web/">
+    <Project Path="TechFlow.Web/TechFlow.Web.csproj" />
+  </Folder>
+  <Folder Name="/F.Documents/" />
+  <Folder Name="/F.Documents/1.sprint-logs/">
+    <File Path="sprint-01.md" />
+  </Folder>
+  <Folder Name="/F.Documents/2.retrospectives/">
+    <File Path="retro-01.md" />
+  </Folder>
+</Solution>
